@@ -1,3 +1,7 @@
+# Target Robotics, Vision and AI Venues
+
+[期刊排名](#target-journals) · [会议投稿](#target-conferences) · [期刊投稿指南](#journal-submission-guide)
+
 # Target Journals
 
 > Ranking data updated on **2026-07-31**.
@@ -95,14 +99,25 @@ python scripts/fetch_letpub_rankings.py
 
 > CCF 等级来自第七版（2026）；`—` 表示目录未收录。会议按领域代表性排序。旧版 Google Scholar h5 指标缺少稳定的年度来源，已移除，避免把历史快照误当作当前排名。
 
+## 2027 主会投稿日期
+
+核验于 2026-11-30。AoE 为 UTC−12。
+
+| 会议 | 摘要或注册 | 全文 | 官方来源 |
+| --- | --- | --- | --- |
+| RSS 2027 | 2026-12-04 23:59 AoE（第 1 阶段扩展摘要） | 2027-04-16 23:59 AoE（受邀进入第 2 阶段） | [CFP](https://roboticsconference.org/information/cfp/) |
+| IROS 2027 | — | 2027-03-01（所引页面未列时刻和时区） | [IEEE RAS](https://www.ieee-ras.org/event/2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-70525/) |
+| ICRA 2027 | — | 2026-09-16 23:59 PST（沿用官网时区写法，已截止） | [征稿页](https://2027.ieee-icra.org/Contribute/) |
+| CVPR 2027 | 2026-11-10 AoE（注册，已截止） | 2026-11-16 AoE（已截止） | [CFP](https://cvpr.thecvf.com/Conferences/2027/CallForPapers) |
+
 ## Robotics
 
 | CCF (2026) | Conference | Primary scope |
 | :--------- | :--------- | :------------ |
-| B | IEEE International Conference on Robotics and Automation (ICRA) | 综合机器人旗舰 |
-| — | Robotics: Science and Systems (RSS) | 机器人科学与系统 |
-| C | IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) | 综合智能机器人 |
-| — | Conference on Robot Learning (CoRL) | 机器人学习 |
+| B | [IEEE International Conference on Robotics and Automation (ICRA)](https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/) | 综合机器人旗舰 |
+| — | [Robotics: Science and Systems (RSS)](https://roboticsconference.org/) | 机器人科学与系统 |
+| C | [IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)](https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/) | 综合智能机器人 |
+| — | [Conference on Robot Learning (CoRL)](https://www.corl.org/) | 机器人学习 |
 | — | ACM/IEEE International Conference on Human-Robot Interaction (HRI) | 人机交互与社会机器人 |
 | — | IEEE-RAS International Conference on Humanoid Robots (Humanoids) | 人形机器人 |
 | — | IEEE International Conference on Automation Science and Engineering (CASE) | 自动化科学与工程 |
@@ -115,9 +130,9 @@ python scripts/fetch_letpub_rankings.py
 
 | CCF (2026) | Conference | Primary scope |
 | :--------- | :--------- | :------------ |
-| A | IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) | 计算机视觉旗舰 |
-| A | IEEE/CVF International Conference on Computer Vision (ICCV) | 计算机视觉旗舰 |
-| B | European Conference on Computer Vision (ECCV) | 计算机视觉旗舰 |
+| A | [IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)](https://cvpr.thecvf.com/) | 计算机视觉旗舰 |
+| A | [IEEE/CVF International Conference on Computer Vision (ICCV)](https://iccv.thecvf.com/) | 计算机视觉旗舰 |
+| B | [European Conference on Computer Vision (ECCV)](https://eccv.ecva.net/) | 计算机视觉旗舰 |
 | A | Conference on Neural Information Processing Systems (NeurIPS) | 机器学习与AI |
 | A | International Conference on Machine Learning (ICML) | 机器学习 |
 | A | International Conference on Learning Representations (ICLR) | 表征学习与深度学习 |
@@ -140,7 +155,22 @@ python scripts/fetch_letpub_rankings.py
 
 
 
-# Journal List
+# Journal submission guide
+
+核验于 2026-11-30。页数按对应指南规定的版式计算。
+
+| 期刊 | 稿件类型与投稿篇幅 | 终稿及超页 | 官方指南 |
+| --- | --- | --- | --- |
+| T-RO | Regular／Survey 初投建议最多 18 页。Communication 最多 4 页。图表和参考文献计入。 | Regular／Survey 终稿最多 20 页。Regular 从第 13 页起收费，Survey 从第 15 页起收费。 | [IEEE RAS](https://www.ieee-ras.org/publications/t-ro/t-ro-information-for-authors/) |
+| RA-L | Letter 标准 6 页，最多 8 页，含图表、参考文献和附录。 | 第 7–8 页收费。 | [IEEE RAS](https://www.ieee-ras.org/publications/ra-l/ra-l-information-for-authors/) |
+| IJRR | Original Paper 通常为最终双栏版式 12 页，篇幅明显偏离的稿件也可酌情考虑。 | 12 页为常规篇幅。 | [Sage](https://journals.sagepub.com/author-instructions/IJR) |
+| TPAMI | 初投上限请查期刊投稿说明。 | IEEE Computer Society 通用规则下，Regular 刊登超过 12 排版页收费，含参考文献与作者简介。 | [期刊入口](https://www.computer.org/csdl/journal/tp) · [作者资源](https://www.computer.org/publications/author-resources) |
+| TIP | Regular 初投最多 13 页，修回最多 16 页。Comment Correspondence 初投最多 2 页。 | 刊登超过 10 页适用强制超页费。 | [IEEE SPS](https://signalprocessingsociety.org/publications-resources/guidelines-associate-editors) |
+
+<details>
+<summary>历史页数记录（待核验）</summary>
+
+以下为旧版记录。投稿请查期刊当前作者指南。
 
 ### **Robotics and Its Neighborhood**
 
@@ -216,6 +246,8 @@ Page limit: Paper (-14), Letter (-5)
 
 
 
+</details>
+
 ## References
 
 [1] [Journal Citation Reports](https://jcr.clarivate.com/jcr/home)
@@ -224,7 +256,7 @@ Page limit: Paper (-14), Letter (-5)
 
 [3] https://jackietseng.github.io/conference_call_for_paper/conferences-with-ccf.html
 
-[4] [CCF AI](https://www.ccf.org.cn/Academic_Evaluation/AI])
+[4] [CCF AI](https://www.ccf.org.cn/Academic_Evaluation/AI)
 
 [5] [CCF Computer Graphics and Multimedia](https://www.ccf.org.cn/Academic_Evaluation/CGAndMT)
 
