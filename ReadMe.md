@@ -110,6 +110,20 @@ python scripts/fetch_letpub_rankings.py
 | ICRA 2027 | — | 2026-09-16 23:59 PST（沿用官网时区写法，已截止） | [征稿页](https://2027.ieee-icra.org/Contribute/) |
 | CVPR 2027 | 2026-11-10 AoE（注册，已截止） | 2026-11-16 AoE（已截止） | [CFP](https://cvpr.thecvf.com/Conferences/2027/CallForPapers) |
 
+## 主会论文录用率
+
+核验于 2026-11-30。录用率按所引来源公布的录用数 ÷ 投稿数计算，四舍五入到一位小数。各届次的统计口径可能不同，仅供往届参考。
+
+| 会议届次 | 录用数 / 投稿数 | 录用率 | 统计口径 | 来源 |
+| --- | ---: | ---: | --- | --- |
+| ICRA 2025 | 1,606 / 4,250 | 37.8% | 官网公布的投稿总数 | [会议统计](https://2025.ieee-icra.org/announcements/icra-2025-highlight-statistics/) |
+| IROS 2025 | 1,991 / 4,306 | 46.2% | 会议论文，排除期刊转投 | [会议手册](https://www.iros25.org/templates/iros2025/doc/IROS2025-Digest.pdf) |
+| RSS 2025 | 163 / 594 | 27.4% | 按基金会公布的篇数计算。其页面另列 28.4%，与所列篇数不一致 | [RSS Foundation](https://roboticsfoundation.org/conferences/) |
+| CoRL 2026 | 687 / 2,094 | 32.8% | 有效投稿（active submissions） | [组委会公告](https://x.com/corl_conf/status/2095971635593404733) |
+| CVPR 2026 | 4,089 / 16,092 | 25.4% | 官方闭幕公告的投稿和录用展示篇数 | [闭幕公告](https://cvpr.thecvf.com/Conferences/2026/News/Closing) |
+| ICCV 2025 | 2,701 / 11,239 | 24.0% | 有效投稿 | [大会主席报告](https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf) |
+| ECCV 2024 | 2,387 / 8,585 | 27.8% | 有效投稿 | [官方论文集](https://link.springer.com/book/10.1007/978-3-031-72989-8) |
+
 ## Robotics
 
 | CCF (2026) | Conference | Primary scope |
