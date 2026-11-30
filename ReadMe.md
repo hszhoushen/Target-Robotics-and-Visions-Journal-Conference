@@ -32,10 +32,9 @@ python scripts/fetch_letpub_rankings.py
 | — | [2区](https://www.letpub.com.cn/index.php?journalid=10953&page=journalapp&view=detail) | 是 | [Q2](https://www.journalmetrics.org/journal/ieee-robotics-and-automation-letters) | IEEE Robotics and Automation Letters ([RA-L](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369)) | 5.3 | 1681 |
 | — | [1区](https://www.letpub.com.cn/index.php?journalid=3433&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-asme-transactions-on-mechatronics) | IEEE/ASME Transactions on Mechatronics ([T-MECH](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=3516)) | 7.3 | 646 |
 | B | [2区](https://www.letpub.com.cn/index.php?journalid=3365&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-transactions-on-automation-science-and-engineering) | IEEE Transactions on Automation Science and Engineering ([T-ASE](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8856)) | 6.4 | 1053 |
+| — | [2区](https://www.letpub.com.cn/index.php?journalid=3397&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-transactions-on-instrumentation-and-measurement) | IEEE Transactions on Instrumentation and Measurement ([TIM](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=19)) | 5.9 | 4154 |
 | — | [3区](https://www.letpub.com.cn/index.php?journalid=3350&page=journalapp&view=detail) | 否 | [Q1](https://www.journalmetrics.org/journal/ieee-robotics-and-automation-magazine) | IEEE Robotics & Automation Magazine ([RAM](https://www.ieee-ras.org/publications/ram)) | 7.2 | 48 |
-| — | [2区](https://www.letpub.com.cn/index.php?journalid=27111&page=journalapp&view=detail) | 否 | [未收录](https://www.journalmetrics.org/journal/ieee-transactions-on-intelligent-vehicles) | IEEE Transactions on Intelligent Vehicles ([T-IV](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857)) | 14.3 | 382 |
 | B | [1区](https://www.letpub.com.cn/index.php?journalid=3398&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-transactions-on-intelligent-transportation-systems) | IEEE Transactions on Intelligent Transportation Systems ([T-ITS](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979)) | 8.4 | 1656 |
-| B | [1区](https://www.letpub.com.cn/index.php?journalid=9467&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-transactions-on-cybernetics) | IEEE Transactions on Cybernetics ([T-CYB](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036)) | 10.5 | 587 |
 | — | [2区](https://www.letpub.com.cn/index.php?journalid=4530&page=journalapp&view=detail) | 否 | [Q2](https://www.journalmetrics.org/journal/journal-of-field-robotics) | Journal of Field Robotics ([JFR](https://www.journalfieldrobotics.org/)) | 5.2 | 254 |
 | — | [1区](https://www.letpub.com.cn/index.php?journalid=7313&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/robotics-and-computer-integrated-manufacturing) | [Robotics and Computer-Integrated Manufacturing](https://www.sciencedirect.com/journal/robotics-and-computer-integrated-manufacturing) | 11.4 | 209 |
 | — | [2区](https://www.letpub.com.cn/index.php?journalid=10148&page=journalapp&view=detail) | 否 | [Q2](https://www.journalmetrics.org/journal/soft-robotics) | [Soft Robotics](https://www.liebertpub.com/loi/soro) | 6.1 | 68 |
@@ -51,6 +50,8 @@ python scripts/fetch_letpub_rankings.py
 | CCF (2026) | 新锐 (2026) | Top | JCR (2026) | Journal Name | IF (LetPub) | Annual papers (LetPub) |
 | :--------- | :---------- | :--: | :--------- | :----------- | -----------: | ---------------------: |
 | A | [1区](https://www.letpub.com.cn/index.php?journalid=3411&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-transactions-on-pattern-analysis-and-machine-intelligence) | IEEE Transactions on Pattern Analysis and Machine Intelligence ([TPAMI](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34)) | 18.6 | 774 |
+| B | [1区](https://www.letpub.com.cn/index.php?journalid=9467&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-transactions-on-cybernetics) | IEEE Transactions on Cybernetics ([T-CYB](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036)) | 10.5 | 587 |
+| — | [2区](https://www.letpub.com.cn/index.php?journalid=27111&page=journalapp&view=detail) | 否 | [未收录](https://www.journalmetrics.org/journal/ieee-transactions-on-intelligent-vehicles) | IEEE Transactions on Intelligent Vehicles ([T-IV](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857)) | 14.3 | 382 |
 | A | [2区](https://www.letpub.com.cn/index.php?journalid=3703&page=journalapp&view=detail) | 否 | [Q1](https://www.journalmetrics.org/journal/international-journal-of-computer-vision) | International Journal of Computer Vision ([IJCV](https://link.springer.com/journal/11263)) | 9.3 | 268 |
 | A | [1区](https://www.letpub.com.cn/index.php?journalid=3390&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-transactions-on-image-processing) | IEEE Transactions on Image Processing ([TIP](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83)) | 13.7 | 618 |
 | — | [1区](https://www.letpub.com.cn/index.php?journalid=11172&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/nature-machine-intelligence) | [Nature Machine Intelligence](https://www.nature.com/natmachintell/) | 23.9 | 154 |
@@ -75,7 +76,6 @@ python scripts/fetch_letpub_rankings.py
 | C | [1区](https://www.letpub.com.cn/index.php?journalid=2799&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/expert-systems-with-applications) | Expert Systems with Applications ([ESWA](https://www.sciencedirect.com/journal/expert-systems-with-applications)) | 7.5 | 4059 |
 | C | [1区](https://www.letpub.com.cn/index.php?journalid=2513&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/engineering-applications-of-artificial-intelligence) | Engineering Applications of Artificial Intelligence ([EAAI](https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence)) | 8.0 | 3185 |
 | — | [2区](https://www.letpub.com.cn/index.php?journalid=760&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/applied-soft-computing) | [Applied Soft Computing](https://www.sciencedirect.com/journal/applied-soft-computing) | 6.6 | 1556 |
-| — | [2区](https://www.letpub.com.cn/index.php?journalid=3397&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/ieee-transactions-on-instrumentation-and-measurement) | IEEE Transactions on Instrumentation and Measurement ([TIM](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=19)) | 5.9 | 4154 |
 | — | [2区](https://www.letpub.com.cn/index.php?journalid=4698&page=journalapp&view=detail) | 否 | [Q1](https://www.journalmetrics.org/journal/journal-of-intelligent-manufacturing) | [Journal of Intelligent Manufacturing](https://link.springer.com/journal/10845) | 7.4 | 208 |
 | C | [3区](https://www.letpub.com.cn/index.php?journalid=3785&page=journalapp&view=detail) | 否 | [Q2](https://www.journalmetrics.org/journal/international-journal-of-intelligent-systems) | [International Journal of Intelligent Systems](https://onlinelibrary.wiley.com/journal/1098111x) | 3.7 | 185 |
 | C | [2区](https://www.letpub.com.cn/index.php?journalid=6141&page=journalapp&view=detail) | 是 | [Q1](https://www.journalmetrics.org/journal/neurocomputing) | [Neurocomputing](https://www.sciencedirect.com/journal/neurocomputing) | 6.5 | 2683 |
@@ -109,6 +109,20 @@ python scripts/fetch_letpub_rankings.py
 | IROS 2027 | — | 2027-03-01（所引页面未列时刻和时区） | [IEEE RAS](https://www.ieee-ras.org/event/2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-70525/) |
 | ICRA 2027 | — | 2026-09-16 23:59 PST（沿用官网时区写法，已截止） | [征稿页](https://2027.ieee-icra.org/Contribute/) |
 | CVPR 2027 | 2026-11-10 AoE（注册，已截止） | 2026-11-16 AoE（已截止） | [CFP](https://cvpr.thecvf.com/Conferences/2027/CallForPapers) |
+
+## 主会论文录用率
+
+核验于 2026-11-30。录用率按所引来源公布的录用数 ÷ 投稿数计算，四舍五入到一位小数。各届次的统计口径可能不同，仅供往届参考。
+
+| 会议届次 | 录用数 / 投稿数 | 录用率 | 统计口径 | 来源 |
+| --- | ---: | ---: | --- | --- |
+| ICRA 2025 | 1,606 / 4,250 | 37.8% | 官网公布的投稿总数 | [会议统计](https://2025.ieee-icra.org/announcements/icra-2025-highlight-statistics/) |
+| IROS 2025 | 1,991 / 4,306 | 46.2% | 会议论文，排除期刊转投 | [会议手册](https://www.iros25.org/templates/iros2025/doc/IROS2025-Digest.pdf) |
+| RSS 2025 | 163 / 594 | 27.4% | 按基金会公布的篇数计算。其页面另列 28.4%，与所列篇数不一致 | [RSS Foundation](https://roboticsfoundation.org/conferences/) |
+| CoRL 2026 | 687 / 2,094 | 32.8% | 有效投稿（active submissions） | [组委会公告](https://x.com/corl_conf/status/2095971635593404733) |
+| CVPR 2026 | 4,089 / 16,092 | 25.4% | 官方闭幕公告的投稿和录用展示篇数 | [闭幕公告](https://cvpr.thecvf.com/Conferences/2026/News/Closing) |
+| ICCV 2025 | 2,701 / 11,239 | 24.0% | 有效投稿 | [大会主席报告](https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf) |
+| ECCV 2024 | 2,387 / 8,585 | 27.8% | 有效投稿 | [官方论文集](https://link.springer.com/book/10.1007/978-3-031-72989-8) |
 
 ## Robotics
 
@@ -166,87 +180,6 @@ python scripts/fetch_letpub_rankings.py
 | IJRR | Original Paper 通常为最终双栏版式 12 页，篇幅明显偏离的稿件也可酌情考虑。 | 12 页为常规篇幅。 | [Sage](https://journals.sagepub.com/author-instructions/IJR) |
 | TPAMI | 初投上限请查期刊投稿说明。 | IEEE Computer Society 通用规则下，Regular 刊登超过 12 排版页收费，含参考文献与作者简介。 | [期刊入口](https://www.computer.org/csdl/journal/tp) · [作者资源](https://www.computer.org/publications/author-resources) |
 | TIP | Regular 初投最多 13 页，修回最多 16 页。Comment Correspondence 初投最多 2 页。 | 刊登超过 10 页适用强制超页费。 | [IEEE SPS](https://signalprocessingsociety.org/publications-resources/guidelines-associate-editors) |
-
-<details>
-<summary>历史页数记录（待核验）</summary>
-
-以下为旧版记录。投稿请查期刊当前作者指南。
-
-### **Robotics and Its Neighborhood**
-
-**IEEE Transactions on Robotics**
-
-Page limit: Regular (12-20)
-
-**The International Journal of Robotics Research**
-
-Page limit: Regular (13-)
-
-**IEEE Robotics and Automation Letters**
-
-Page limit: Regular (6-8)
-
-**IEEE Robotics and Automation Magazine ([RAM](http://www.ieee-ras.org/publications/ram))**
-
-Page limit: Regular/Special (-9)
-
-**IEEE Transactions on Automation Science and Engineering**
-
-Page limit: Regular (12-20), Short (6-8)
-
-**IEEE Transactions on Intelligent Transportation Systems**
-
-Page limit: Regular (10-), Short (6-), Practitioner (6-), Survey (18-)
-
-**IEEE/ASME Transactions on Mechatronics**
-
-Page limit: Regular (8-12), Short (4-6)
-
-**IEEE Transactions on Instrumentation and Measurement**
-
-Page limit: Regular (8-), Short (2-3)
-
-**IEEE Transactions on Cybernetics**
-
-Page limit: Regular (-10-), Correspondence (-5)
-
-**IEEE Transactions on Industrial Electronics**
-
-Page limit: Regular (-8), Letter (-3)
-
-**IEEE Transactions on Consumer Electronics**
-
-Page limit: Regular (-9) / c.f. Author limit (-5)
-
-**IEEE Transactions on Vehicular Technology**
-
-Page limit: Regular (-15), Correspondence (-5)
-
-**IEEE Transactions on Control Systems Technology**
-
-Page limit: Paper (12-), Brief (6-)
-
-
-
-### **Computer Vision**
-
-**IEEE Transactions on Pattern Analysis and Machine Intelligence**
-
-Page limit: Regular (-18), Short (-8), Comments (-2.5), Survey (-20)
-
-**IEEE Transactions on Image Processing**
-
-Page limit: Regular (-13), Correspondence (-2)
-
-**IEEE Transactions on Circuits and Systems for Video Technology**
-
-Page limit: Paper (-14), Letter (-5)
-
-
-
-
-
-</details>
 
 ## References
 
